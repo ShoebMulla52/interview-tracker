@@ -4,10 +4,12 @@ package interview_tracker.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
+import lombok.extern.slf4j.Slf4j;
 
 import java.time.LocalDateTime;
 
 @Entity
+@Slf4j
 @Table(name = "admins")
 @Getter
 @Setter
@@ -36,4 +38,6 @@ public class Admin {
     public void prePersist() {
         createdAt = LocalDateTime.now();
     }
+
+
 }
